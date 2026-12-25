@@ -1,0 +1,20 @@
+{
+  "name": "pulumi_policy",
+  "package": "pulumi-policy",
+  "version": "1.0.0",
+  "title": "مكتبة pulumi_policy للغة APL",
+  "description": "مكتبة pulumi_policy للغة APL. كلمات عربية للغة APL تلف حزمة pulumi_policy.",
+  "entry": "pulumi_policy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pulumi-policy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pulumi_policy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pulumi_policy"
+}
